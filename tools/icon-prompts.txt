@@ -1,0 +1,28 @@
+fire_0.webp | stylized RPG anime skill icon, Rajada de Fogo, fire element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+fire_1.webp | stylized RPG anime skill icon, Arco de Fogo, fire element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+fire_2.webp | stylized RPG anime skill icon, Propulsão em chamas, fire element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+fire_3.webp | stylized RPG anime skill icon, Relâmpago, fire element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+fire_4.webp | stylized RPG anime skill icon, Vanish de brasa, fire element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+fire_5.webp | stylized RPG anime skill icon, Beam supremo, fire element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+fire_6.webp | stylized RPG anime skill icon, Agarrão especial, fire element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+water_0.webp | stylized RPG anime skill icon, Jato de água, water element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+water_1.webp | stylized RPG anime skill icon, Estacas de gelo, water element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+water_2.webp | stylized RPG anime skill icon, Onda curativa, water element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+water_3.webp | stylized RPG anime skill icon, Prisão de gelo, water element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+water_4.webp | stylized RPG anime skill icon, Vanish de névoa, water element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+water_5.webp | stylized RPG anime skill icon, Beam supremo, water element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+water_6.webp | stylized RPG anime skill icon, Agarrão especial, water element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+earth_0.webp | stylized RPG anime skill icon, Arremesso de rocha, earth element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+earth_1.webp | stylized RPG anime skill icon, Parede de pedra, earth element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+earth_2.webp | stylized RPG anime skill icon, Terremoto, earth element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+earth_3.webp | stylized RPG anime skill icon, Meteoro, earth element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+earth_4.webp | stylized RPG anime skill icon, Vanish de areia, earth element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+earth_5.webp | stylized RPG anime skill icon, Beam supremo, earth element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+earth_6.webp | stylized RPG anime skill icon, Agarrão especial, earth element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+air_0.webp | stylized RPG anime skill icon, Lufada de vento, air element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+air_1.webp | stylized RPG anime skill icon, Esfera de ar, air element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+air_2.webp | stylized RPG anime skill icon, Furacão, air element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+air_3.webp | stylized RPG anime skill icon, Explosão sônica, air element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+air_4.webp | stylized RPG anime skill icon, Vanish de vento, air element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+air_5.webp | stylized RPG anime skill icon, Beam supremo, air element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
+air_6.webp | stylized RPG anime skill icon, Agarrão especial, air element, bold glowing glyph centered, dark vignette background, golden rounded frame, 1:1, game UI icon, no text
